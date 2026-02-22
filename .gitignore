@@ -26,3 +26,6 @@ voc_representations.h5
 VOCdevkit/
 VOCtrainval_06-Nov-2007.tar.gz
 node_modules/
+# local virtual envs
+.venv/
+dl-venv/
